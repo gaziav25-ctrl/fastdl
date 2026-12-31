@@ -1,0 +1,8 @@
+zp_safeplace - zombie place
+by DimeX (21.08.2010)
+
+wpoly: 200-600 (max 850)
+epoly: 1000-2000 (max 2700)
+
+email: dimexby@mail.ru
+icq: 599109582
